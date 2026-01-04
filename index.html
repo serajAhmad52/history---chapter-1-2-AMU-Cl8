@@ -1,0 +1,936 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><meta name='viewport' content='width=device-width, initial-scale=1'/><meta name='viewport' content='width=device-width, initial-scale=1'/>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integral School - History Practice Test (Class 8)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(to right, #C0392B, #E74C3C);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-family: 'Times New Roman', serif;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header-box {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            backdrop-filter: blur(5px);
+        }
+        
+        .header-box h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+        }
+        
+        .header-box h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            color: #FFEB3B;
+        }
+        
+        .header-box p {
+            font-size: 18px;
+            margin: 5px 0;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 20px;
+            font-size: 17px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .email-contact {
+            background: linear-gradient(to right, #FF512F, #F09819);
+            color: white;
+        }
+        
+        .mobile-contact {
+            background: linear-gradient(to right, #00b09b, #96c93d);
+            color: white;
+        }
+        
+        .student-details {
+            padding: 25px;
+            background-color: #f8f9fa;
+            border-bottom: 2px dashed #ddd;
+        }
+        
+        .input-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .input-field {
+            flex: 1;
+            min-width: 280px;
+        }
+        
+        .input-field label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2C3E50;
+            font-size: 16px;
+        }
+        
+        .input-field input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        
+        .timer-section {
+            padding: 15px 25px;
+            background-color: #ffeaea;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ffcccc;
+        }
+        
+        .timer {
+            font-size: 32px;
+            font-weight: bold;
+            color: #C0392B;
+            background-color: white;
+            padding: 12px 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            font-family: 'Courier New', monospace;
+            min-width: 140px;
+            text-align: center;
+        }
+        
+        .instructions {
+            padding: 20px 25px;
+            background-color: #fff5f5;
+            border-bottom: 2px solid #ddd;
+            font-size: 16px;
+        }
+        
+        .instructions h3 {
+            color: #C0392B;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .instructions ul {
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 8px;
+        }
+        
+        .questions-container {
+            padding: 25px;
+        }
+        
+        .chapter-heading {
+            background: linear-gradient(to right, #3498db, #2980b9);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 25px 0 20px 0;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .chapter-heading.chapter2 {
+            background: linear-gradient(to right, #9b59b6, #8e44ad);
+        }
+        
+        .question {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #eee;
+        }
+        
+        .question-text {
+            font-family: 'Times New Roman', serif;
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #2C3E50;
+            line-height: 1.6;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .option {
+            padding: 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 16px;
+            background-color: #f9f9f9;
+            display: flex;
+            align-items: center;
+        }
+        
+        .option:hover {
+            background-color: #e3f2fd;
+            border-color: #90caf9;
+        }
+        
+        .option.selected {
+            background-color: #bbdefb;
+            border-color: #2196f3;
+            font-weight: bold;
+        }
+        
+        .submit-section {
+            padding: 25px;
+            text-align: center;
+            background-color: #f8f9fa;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(to right, #C0392B, #E74C3C);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(192, 57, 43, 0.3);
+        }
+
+        .result-section, .answer-key, .whatsapp-notification {
+            display: none;
+            padding: 25px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        
+        .result-section { 
+            background-color: #e8f5e9; 
+            border-top: 3px solid #4CAF50;
+        }
+        
+        .answer-key { 
+            background-color: #f5f5f5; 
+            border-top: 3px solid #ddd; 
+        }
+        
+        .whatsapp-notification { 
+            background-color: #25D366; 
+            color: white; 
+            text-align: center; 
+        }
+
+        .key-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            gap: 10px;
+        }
+        
+        .key-item {
+            background: white; 
+            padding: 10px; 
+            border-radius: 5px; 
+            text-align: center; 
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            .options { grid-template-columns: 1fr; }
+            .key-grid { grid-template-columns: repeat(5, 1fr); }
+        }
+        
+        @media (max-width: 480px) {
+            .key-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>INTEGRAL SCHOOL PAHLAM SB PUR SAHARSA</h1>
+            <div class="header-box">
+                <h2>Class 8 - History Practice Test</h2>
+                <h3>Chapters: How When and Where & From Trade to Territory</h3>
+                <p>• Complete Practice Test with 59 Questions</p>
+                <p>• Based on NCERT and CBSE Curriculum</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item email-contact"><i class="fas fa-envelope"></i> seraj52.sab@gmail.com</div>
+                <div class="contact-item mobile-contact"><i class="fas fa-phone"></i> 9576739852</div>
+            </div>
+        </div>
+        
+        <div class="student-details">
+            <div class="input-group">
+                <div class="input-field">
+                    <label>Student Name</label>
+                    <input type="text" id="studentName">
+                </div>
+                <div class="input-field">
+                    <label>Roll Number</label>
+                    <input type="text" id="rollNumber">
+                </div>
+            </div>
+        </div>
+        
+        <div class="timer-section">
+            <div class="timer-label"><i class="fas fa-clock"></i> Time Remaining:</div>
+            <div class="timer" id="timer">35:00</div>
+        </div>
+        
+        <div class="instructions">
+            <h3><i class="fas fa-info-circle"></i> Instructions:</h3>
+            <ul>
+                <li>Total Questions: 59 | Time: 35 minutes</li>
+                <li>All questions are compulsory.</li>
+                <li>Each question carries 1 mark.</li>
+                <li>Click on your answer choice to select it.</li>
+                <li>Click the "Submit Test" button when finished.</li>
+                <li>You can send your result directly to the teacher via WhatsApp.</li>
+            </ul>
+        </div>
+        
+        <div class="questions-container" id="questionsContainer"></div>
+        
+        <div class="submit-section">
+            <button class="submit-btn" id="submitBtn"><i class="fas fa-paper-plane"></i> Submit Test</button>
+        </div>
+
+        <div class="whatsapp-notification" id="whatsappNotification">
+            <i class="fab fa-whatsapp"></i> <span id="whatsappMessage"></span>
+        </div>
+        
+        <div class="result-section" id="resultSection">
+            <h2 style="text-align:center; color: #2C3E50; margin-bottom: 20px;">Test Result - History (Chapters 1 & 2)</h2>
+            <div id="resultDetails"></div>
+            <div style="font-size: 40px; text-align:center; font-weight:bold; margin: 20px; color: #2C3E50;" id="scoreDisplay"></div>
+            <div id="feedback"></div>
+            <div id="incorrectQuestions" style="margin-top: 20px; padding: 15px; background: #fff3cd; border-radius: 8px; display: none;">
+                <h3 style="color: #856404; margin-bottom: 10px;"><i class="fas fa-exclamation-triangle"></i> Incorrect Questions:</h3>
+                <div id="incorrectList"></div>
+            </div>
+        </div>
+        
+        <div class="answer-key" id="answerKey">
+            <h3 style="text-align:center; margin-bottom:15px; color: #2C3E50;">Answer Key</h3>
+            <div class="key-grid" id="keyGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        const questions = [
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Who was the last Viceroy of India?",
+                options: ["Lord Canning", "Lord Mountbatten", "dtipon", "Lord Wellesley"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "A list of historical events is given below. Choose the one where a precise date can be fixed.",
+                options: [
+                    "Start of Mughal Rule in India",
+                    "Start of British rule in India",
+                    "Assassination of Mahatma Gandhi",
+                    "Start of Non-cooperation Movement"
+                ],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "When did Tipu Sultan became the ruler of Mysore?",
+                options: ["1781", "1780", "1779", "1782"],
+                correct: 3
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Autobiographies are account of people written by whom?",
+                options: ["Historians", "Calligraphists", "By other people", "Themselves"],
+                correct: 3
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Who was the Scottish economist and political philosopher during 1817?",
+                options: ["Wellesley", "James Princep", "Canning", "James Mill"],
+                correct: 3
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "What do you mean by contemporary?",
+                options: [
+                    "The term refers to the future period.",
+                    "The term refers to the present period.",
+                    "The term refers to the past period.",
+                    "None of these"
+                ],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "History is about finding out how things were in the past and how things have _______",
+                options: ["Changed", "Started", "Ended/completed", "Evolved"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Which one of the sources do historians use in writing about the last 250 years of Indian history?",
+                options: [
+                    "Official records of the French administration",
+                    "Official records of the British administration",
+                    "Official records of the Church administration",
+                    "None of the above"
+                ],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Goddess _______ was a symbol of British power in India.",
+                options: ["Victoria", "Athena", "Britannia", "Elizabeth"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "What is Imperialism?",
+                options: [
+                    "Imperialism is a political system",
+                    "Imperialism is a technical term",
+                    "Imperialism is a traditional system",
+                    "None of these"
+                ],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "How did many historians refer British period in India as?",
+                options: ["Modern", "Colonial", "Political subjugation", "None of these"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "According to Mills, all _______ societies were of lower level.",
+                options: ["African", "Asian", "European", "American"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "History is considered to be a study of _______",
+                options: ["The Future", "Comparisons", "The Past", "The Present"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "James Mill was of the opinion that before British came to India, _______ ruled the country.",
+                options: [
+                    "Hindus and Muslims",
+                    "Only Hindus",
+                    "Hindus, Muslims and Christians",
+                    "Only Muslims"
+                ],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Which were not the sources of information of the British administration?",
+                options: ["Memos", "Reports", "Notes", "Diaries of Indians"],
+                correct: 3
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Historians believed that 'Time does not have to be always _______ dated in terms of a particular year or month'.",
+                options: ["Abstruse", "Precise", "Ambiguous", "Imprecise"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Name the three volume work of James Mill, the Scottish economist and philosopher.",
+                options: [
+                    "Glimpses of India",
+                    "History of British India",
+                    "An ancient History of India",
+                    "Glimpses of British History"
+                ],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "When did the National Archives came up in India?",
+                options: ["1875", "1956", "1920", "1985"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "At present about what Historians do not write?",
+                options: [
+                    "How people earned their livelihood",
+                    "What was produced",
+                    "How markets came up",
+                    "Kings and battles"
+                ],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "British documents were carefully copied by _______ during the 18th century.",
+                options: ["writer", "calligraphists", "military personal", "journalists"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "According to Mills, _______ rule was capable of civilising Indian society.",
+                options: ["Hindu", "Muslim", "British", "French"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Where was National Archives in India located?",
+                options: ["Mumbai", "Madras", "Delhi", "None of these"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "When Historians write History, they divide it into different chapters. Why?",
+                options: [
+                    "To give a neat look and presentation",
+                    "To give each chapter some coherence",
+                    "For easier selection of dates.",
+                    "To associate the events separately"
+                ],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Pick out the statement that does not justify the significance of a timeline in History.",
+                options: [
+                    "A time line helps to identify the chronological occurrence of an event in a planned and arranged manner",
+                    "A timeline helps to keep information according to the sequence of events",
+                    "A timeline is not a graphical interpretation",
+                    "A timeline is organized according to the dates"
+                ],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "History is about finding out how things were in the past and how things have _______",
+                options: ["Changed", "Started", "Ended/completed", "Evolved"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 1: How When and Where",
+                question: "Listed below are a few statements with respect to the British rule in India. Which one do you think is a wrong statement?",
+                options: [
+                    "British established control over the economy and society without changing the customs and practices prevalent in India",
+                    "British conquered the country and established their rule subjugating local nawabs and rajas",
+                    "British produced the crops they needed for export",
+                    "British collected revenue to meet all the expenses bought goods they wanted at low prices"
+                ],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Which of the following was NOT the Presidency?",
+                options: ["Bengal", "Madras", "Bombay", "Kalikata"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "In Kittoor, the war with East India Company was led by _______",
+                options: ["Rani Lakshmi Bai", "Peshwa", "Rani Chennama", "None"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "What do you call a business enterprise that makes profit primarily through trade, buying goods cheap and selling them at higher process?",
+                options: ["Exchange", "Noncommercial", "Mercantile", "Barter"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Aurangzeb died in the year",
+                options: ["1707", "1710", "1705", "1711"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "_______ was the first person to discover a trading route to India.",
+                options: ["Vasco da Gama", "James Cook", "Columbus", "Thomas Cook"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Battle of Plassey took place in the year",
+                options: ["1757", "1789", "1760", "1755"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "_______ led Englishmen in the Battle of Plassey against Bengal nawab in 1757",
+                options: ["Warren Hasting", "Louis Mountbaitten", "Robert Clive", "Lord Canning"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "From the years mentioned below, choose the correct date of death of Aurangzeb, the Mughal ruler",
+                options: [
+                    "On 3rd March 1800",
+                    "On 3rd March 1707",
+                    "On 3rd March 1750",
+                    "On 3rd March 1850"
+                ],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "European trading companies were attracted to India due to",
+                options: ["cheap land", "cheap labour", "raw material like cotton silk and spices", "none of these"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Why is it considered that Delhi could no longer function as an effective center after the death of Aurangzeb?",
+                options: [
+                    "Many regional powerful kingdoms emerged in various parts asserting their authority",
+                    "Delhi was not considered to be symbolically lucky for the rulers.",
+                    "Delhi only represented the Northern part of India, and the Southern Part was left out without any representation",
+                    "The trading activities could not function from Delhi"
+                ],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "The first English factory was set up in the year",
+                options: ["1600", "1651", "1655", "1665"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "After the death of Arivardi Khan in 1756, who became the Nawab of Bengal?",
+                options: ["Murshid Quli Khan", "Mir Qasim", "Sirajuddaulah", "Mir Jafar"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Robert Clive committed suicide in the year",
+                options: ["1770", "1743", "1767", "1774"],
+                correct: 3
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Which foreign power, from the given list was the last European power to enter India?",
+                options: ["French", "Dutch", "Chinese", "Portuguese"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Who replaced Mir Jafar as the Nawab after his protest against the Company.",
+                options: ["Mir Qasim", "Bahadur Shah", "Aurangzeb", "Alivardhi Khan"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "_______ was capital of Tipu Sultan",
+                options: ["Calicut", "Mangalore", "Seringapatnam", "Masulipatnam"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Which place/city was given to the British by a local ruler in 1639, which was later fortified as Fort St George.?",
+                options: ["Delhi", "Kolkata", "Madras", "Bombay"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "The Maratha chiefs were held together in a confederacy under the Peshwa, Who were the members?",
+                options: ["Scindia", "Holkar", "Bhonsle and Gaikwad", "All of these"],
+                correct: 3
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Rani Channamma was the ruler of",
+                options: ["Bengal", "Kitoor", "Agra", "Delhi"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Marathas were defeated by English in _______ battle of Panipat.",
+                options: ["third", "first", "fourth", "second"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Doctorine of Lapse was introduced by",
+                options: ["Lord Canning", "Lord Dalhousie", "Lord Clive", "Lord Curjon"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Who among the following states was annexed on the argument of misgovernment?",
+                options: ["Satara(1848)", "Sambhalpur (1850)", "Udaipur (1852)", "Awadh (1856)"],
+                correct: 3
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "_______ was defeated by Englishmen in the Battle of Buxar.",
+                options: ["Mir Qasim", "Mir Jafar", "Sirajudaulah", "Alivardi Khan"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Jhansi was annexed by Lord Dalhousie in",
+                options: ["1855", "1854", "1859", "1858"],
+                correct: 1
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Name the movement started in Italy in the 14th century and lasted till 17th century that later provoked the Europeans to come to India and other countries.",
+                options: ["Renaissance", "Nationalism", "Socialism", "Urbanisation"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "British Parliament was called",
+                options: ["House of Commons", "House of Lords", "White House", "Imperial House"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Competition among the companies resulted in",
+                options: ["reduced profits of companies", "quality of goods increased", "price became low", "none of these"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "According to the historians, by the second half of the 18th century, which new power emerged as powerful in India?",
+                options: ["British", "Chinese", "Japanese", "Dutch"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Which treaty gave the Divani to British?",
+                options: ["Treaty of Bengal", "Treaty of Bombay", "Treaty of Allahabad", "None of these"],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "What do you mean by Privy Council?",
+                options: ["King's council", "King's Mansion", "king's kingdom", "None of these"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Which were the important spices that were in great demand in the European market?",
+                options: [
+                    "Coriander, Fenugreek",
+                    "Cumin, Aniseed",
+                    "Pepper, Cloves, Cardamom, Cinnamon",
+                    "Garlic, Ginger, poppy seeds"
+                ],
+                correct: 2
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "_______ introduced 'Doctrine of Lapse'",
+                options: ["Lord Dalhousie", "Robert Clive", "Warren Hastings", "None"],
+                correct: 0
+            },
+            {
+                chapter: "Chapter 2: From Trade to Territory",
+                question: "Name the river on whose bank the first English factory was established?",
+                options: ["Ganga", "Brahamputra", "Hugli", "None"],
+                correct: 2
+            }
+        ];
+
+        let timeLeft = 35 * 60;
+        let userAnswers = new Array(questions.length).fill(null);
+
+        function renderQuestions() {
+            const container = document.getElementById('questionsContainer');
+            let currentChapter = "";
+            
+            questions.forEach((q, i) => {
+                if (q.chapter !== currentChapter) {
+                    currentChapter = q.chapter;
+                    const chapterClass = q.chapter.includes("Chapter 1") ? "chapter-heading" : "chapter-heading chapter2";
+                    const chapterDiv = document.createElement('div');
+                    chapterDiv.className = chapterClass;
+                    chapterDiv.textContent = q.chapter;
+                    container.appendChild(chapterDiv);
+                }
+                
+                const div = document.createElement('div');
+                div.className = 'question';
+                div.innerHTML = `
+                    <div class="question-text">
+                        <span style="background:#4A6491; color:white; padding:2px 8px; border-radius:50%; margin-right:10px">${i+1}</span>
+                        ${q.question}
+                    </div>
+                    <div class="options">
+                        ${q.options.map((opt, oi) => `
+                            <div class="option" onclick="selectOption(${i}, ${oi}, this)">
+                                ${String.fromCharCode(65+oi)}) ${opt}
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function selectOption(qi, oi, el) {
+            const opts = el.parentElement.querySelectorAll('.option');
+            opts.forEach(o => o.classList.remove('selected'));
+            el.classList.add('selected');
+            userAnswers[qi] = oi;
+        }
+
+        function startTimer() {
+            const timerEl = document.getElementById('timer');
+            const interval = setInterval(() => {
+                timeLeft--;
+                let m = Math.floor(timeLeft/60), s = timeLeft%60;
+                timerEl.textContent = `${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
+                if (timeLeft <= 0) { clearInterval(interval); submitTest(); }
+            }, 1000);
+        }
+
+        function submitTest() {
+            let score = 0;
+            let incorrectQs = [];
+            
+            questions.forEach((q, i) => { 
+                if(userAnswers[i] === q.correct) {
+                    score++; 
+                } else {
+                    incorrectQs.push(i+1);
+                }
+            });
+            
+            document.getElementById('resultSection').style.display = 'block';
+            document.getElementById('answerKey').style.display = 'block';
+            document.getElementById('scoreDisplay').textContent = `${score} / 59`;
+            
+            const percentage = ((score / 59) * 100).toFixed(2);
+            let feedback = "";
+            
+            if (percentage >= 90) {
+                feedback = "<p style='color:#2E7D32; text-align:center; font-weight:bold;'><i class='fas fa-trophy'></i> Excellent! You have mastered History Chapters 1 & 2!</p>";
+            } else if (percentage >= 70) {
+                feedback = "<p style='color:#388E3C; text-align:center; font-weight:bold;'><i class='fas fa-star'></i> Good job! You have a good understanding of History.</p>";
+            } else if (percentage >= 50) {
+                feedback = "<p style='color:#F57C00; text-align:center; font-weight:bold;'><i class='fas fa-check-circle'></i> Satisfactory! Review the concepts you got wrong.</p>";
+            } else {
+                feedback = "<p style='color:#D32F2F; text-align:center; font-weight:bold;'><i class='fas fa-book'></i> Needs Improvement! Please study the chapters again.</p>";
+            }
+            
+            document.getElementById('feedback').innerHTML = feedback;
+            
+            if(incorrectQs.length > 0) {
+                document.getElementById('incorrectQuestions').style.display = 'block';
+                document.getElementById('incorrectList').innerHTML = `
+                    <p><strong>Total Incorrect:</strong> ${incorrectQs.length} questions</p>
+                    <p><strong>Question Numbers:</strong> ${incorrectQs.join(', ')}</p>
+                    <p><strong>Percentage:</strong> ${percentage}%</p>
+                `;
+            }
+            
+            const keyGrid = document.getElementById('keyGrid');
+            keyGrid.innerHTML = '';
+            questions.forEach((q, i) => {
+                keyGrid.innerHTML += `<div class="key-item">Q${i+1}: ${String.fromCharCode(65+q.correct)}</div>`;
+            });
+
+            const name = document.getElementById('studentName').value || "Student";
+            const roll = document.getElementById('rollNumber').value || "N/A";
+
+            const msg = `*INTEGRAL SCHOOL PAHLAM SB PUR SAHARSA*\n\n*History Practice Test Result - Chapters 1 & 2 (Class 8)*\n\n*Student:* ${name}\n*Roll No:* ${roll}\n*Score:* ${score}/59\n*Percentage:* ${percentage}%\n*Incorrect Questions:* ${incorrectQs.length > 0 ? incorrectQs.join(', ') : 'None'}\n*Teacher's Feedback:* ${feedback.replace(/<[^>]*>/g, '')}\n\n────────────────────\n*From:* Md Seraj Ahmad (TGT Math Teacher ISLAMIA +2 High School Simri Bakhtiyarpur Saharsa)\n\n*Email:* seraj52.sab@gmail.com\n*Mobile:* 9576739852\n────────────────────\nFor any queries, please contact directly.`;
+
+            const waUrl = `https://wa.me/9576739852?text=${encodeURIComponent(msg)}`;
+            document.getElementById('whatsappNotification').style.display = 'block';
+            document.getElementById('whatsappMessage').innerHTML = `<a href="${waUrl}" target="_blank" style="color:white; text-decoration:underline; font-weight:bold;">Click here to send result to Teacher via WhatsApp</a>`;
+            
+            window.scrollTo(0, document.body.scrollHeight);
+        }
+
+        window.onload = () => { 
+            renderQuestions(); 
+            startTimer(); 
+            document.getElementById('submitBtn').onclick = submitTest; 
+        };
+    </script>
+</body>
+</html>
